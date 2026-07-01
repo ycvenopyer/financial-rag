@@ -1,0 +1,111 @@
+# ==============================
+# Python / Flask 后端
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 测试与类型检查
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==============================
+# Node.js / Vue 前端
+# ==============================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# 包管理器日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==============================
+# 环境变量与密钥
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# RAG 运行时数据（体积大 / 可重建）
+# ==============================
+
+# 本地嵌入模型（BGE-large-zh-v1.5，约 1.3GB）
+rag_back/rag_app/bge-large-zh-v1.5/
+
+# FAISS 向量库
+rag_back/faiss_bge_db_finance_book/
+rag_back/faiss_bge_db_eastmoney_report/
+rag_back/faiss_bge_db_webnews/
+
+# SQLite 数据库
+rag_back/instance/
+
+# 用户上传的评估文件
+rag_back/rag_eval/RAG_evalFile/
+
+# 生成的 PDF 报告
+rag_back/report/
+
+# 原始知识数据（体积大，需自行准备或从数据源获取）
+rag_back/resource/eastmoney-report/
+rag_back/resource/webnews/
+
+# Hugging Face / Sentence-Transformers 模型缓存（如 bge-reranker）
+.cache/
+**/.cache/
+
+# ==============================
+# IDE 与编辑器
+# ==============================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# 操作系统
+# ==============================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==============================
+# 日志与临时文件
+# ==============================
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
